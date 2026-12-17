@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-16T12:57:40Z",
-  "latest_date": "2026-12-16",
+  "updated_at": "2026-12-17T07:52:47Z",
+  "latest_date": "2026-12-17",
   "available_dates": [
-    "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
     "2026-12-15",
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "categories": [
     "ai_official",
@@ -1256,6 +1256,15 @@
     },
     "2026-12-16": {
       "path": "2026/12/2026-12-16.json",
+      "total_items": 60,
+      "categories": {
+        "ai_research": 20,
+        "opensource": 20,
+        "ai_official": 20
+      }
+    },
+    "2026-12-17": {
+      "path": "2026/12/2026-12-17.json",
       "total_items": 60,
       "categories": {
         "ai_research": 20,
